@@ -4,19 +4,19 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>André Indica | Links</title>
+  <title>André Indica | Links Oficiais — Tech, Fit e Achados</title>
   <meta name="description"
-    content="Acesse os produtos e canais de André Indica — site oficial e grupo no Telegram." />
-  <meta property="og:title" content="André Indica | Links" />
+    content="Acesse os 3 canais oficiais de André Indica: Tecnologia, Fitness e Achadinhos — sites oficiais, grupos no Telegram e WhatsApp e redes sociais." />
+  <meta property="og:title" content="André Indica | Links Oficiais — Tech, Fit e Achados" />
   <meta property="og:description"
-    content="Acesse os produtos e canais de André Indica — site oficial e grupo no Telegram." />
+    content="Acesse os 3 canais oficiais de André Indica: Tecnologia, Fitness e Achadinhos — sites oficiais, grupos no Telegram e WhatsApp e redes sociais." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://links.andreindica.com.br" />
   <meta property="og:image" content="https://links.andreindica.com.br/media/andre.png" />
   <meta property="og:image:width" content="512" />
   <meta property="og:image:height" content="512" />
   <link rel="icon" type="image/svg+xml"
-    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0%25' y1='0%25' x2='100%25' y2='100%25'%3E%3Cstop offset='0%25' stop-color='%238b0000'/%3E%3Cstop offset='100%25' stop-color='%23ff1e1e'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='100' height='100' rx='20' fill='url(%23g)'/%3E%3Ctext x='50' y='68' font-family='Arial' font-size='55' font-weight='bold' fill='white' text-anchor='middle'%3EA%3C/text%3E%3C/svg%3E" />
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0%25' y1='0%25' x2='100%25' y2='100%25'%3E%3Cstop offset='0%25' stop-color='%231b3300'/%3E%3Cstop offset='100%25' stop-color='%2376b900'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='100' height='100' rx='22' fill='url(%23g)'/%3E%3Ctext x='50' y='69' font-family='Arial, sans-serif' font-size='54' font-weight='bold' fill='white' text-anchor='middle'%3EA%3C/text%3E%3C/svg%3E" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap"
@@ -32,17 +32,27 @@
 
     :root {
       --bg: #0a0a0f;
-      --surface: rgba(255, 255, 255, 0.04);
+      --surface: rgba(255, 255, 255, 0.03);
+      --surface-btn: rgba(255, 255, 255, 0.04);
       --surface-hover: rgba(255, 255, 255, 0.08);
       --border: rgba(255, 255, 255, 0.08);
-      --border-hover: rgba(255, 255, 255, 0.2);
-      --accent1: #7c3aed;
-      --accent2: #06b6d4;
-      --accent3: #f59e0b;
+      --border-hover: rgba(255, 255, 255, 0.18);
       --text-primary: #f1f5f9;
       --text-secondary: #cbd5e1;
-      --glow1: rgba(124, 58, 237, 0.35);
-      --glow2: rgba(6, 182, 212, 0.25);
+      --text-muted: #94a3b8;
+      --tech: #76b900;
+      --tech-soft: rgba(118, 185, 0, 0.14);
+      --tech-glow: rgba(118, 185, 0, 0.24);
+      --fit: #fc4c01;
+      --fit-soft: rgba(252, 76, 1, 0.14);
+      --fit-glow: rgba(252, 76, 1, 0.24);
+      --achados: #f59e0b;
+      --achados-soft: rgba(245, 158, 11, 0.14);
+      --achados-glow: rgba(245, 158, 11, 0.24);
+    }
+
+    html {
+      scroll-behavior: smooth;
     }
 
     html,
@@ -66,38 +76,39 @@
     .blob {
       position: absolute;
       border-radius: 50%;
-      filter: blur(90px);
-      opacity: 0.45;
-      animation: floatBlob 14s ease-in-out infinite alternate;
+      filter: blur(110px);
+      animation: floatBlob 16s ease-in-out infinite alternate;
       will-change: transform;
     }
 
     .blob-1 {
       width: 520px;
       height: 520px;
-      background: radial-gradient(circle, #7c3aed, transparent 70%);
-      top: -160px;
-      left: -160px;
-      animation-duration: 14s;
+      background: radial-gradient(circle, #76b900, transparent 70%);
+      top: -190px;
+      left: -140px;
+      opacity: 0.24;
+      animation-duration: 15s;
     }
 
     .blob-2 {
-      width: 400px;
-      height: 400px;
-      background: radial-gradient(circle, #06b6d4, transparent 70%);
-      bottom: -120px;
-      right: -120px;
-      animation-duration: 18s;
+      width: 460px;
+      height: 460px;
+      background: radial-gradient(circle, #fc4c01, transparent 70%);
+      bottom: -170px;
+      left: 34%;
+      opacity: 0.2;
+      animation-duration: 19s;
       animation-delay: -5s;
     }
 
     .blob-3 {
-      width: 280px;
-      height: 280px;
+      width: 440px;
+      height: 440px;
       background: radial-gradient(circle, #f59e0b, transparent 70%);
-      top: 50%;
-      left: 55%;
-      opacity: 0.2;
+      top: -100px;
+      right: -150px;
+      opacity: 0.22;
       animation-duration: 22s;
       animation-delay: -9s;
     }
@@ -108,11 +119,11 @@
       }
 
       50% {
-        transform: translate(30px, 20px) scale(1.07);
+        transform: translate(28px, 18px) scale(1.06);
       }
 
       100% {
-        transform: translate(-20px, 40px) scale(0.95);
+        transform: translate(-18px, 32px) scale(0.95);
       }
     }
 
@@ -136,27 +147,35 @@
       flex-direction: column;
       align-items: center;
       justify-content: center;
-      padding: 60px 20px;
+      padding: 44px 20px 36px;
     }
 
-    .card {
+    .hub {
       width: 100%;
-      max-width: 480px;
+      max-width: 1140px;
       display: flex;
       flex-direction: column;
       align-items: center;
-      gap: 0;
     }
 
-    /* ---- Avatar with photo ---- */
+    /* ---- Hero compact ---- */
+    .hero {
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      margin-bottom: 30px;
+    }
+
     .avatar-wrap {
       position: relative;
-      margin-bottom: 28px;
+      margin-bottom: 18px;
     }
 
     .avatar-ring {
       position: absolute;
-      inset: -5px;
+      inset: -4px;
       border-radius: 50%;
       background: conic-gradient(from 0deg, #0a1a00, #4a7c00, #76b900, #2d5a00, #0a1a00);
       animation: spinRing 6s linear infinite;
@@ -172,11 +191,11 @@
     .avatar-inner {
       position: relative;
       z-index: 1;
-      width: 90px;
-      height: 90px;
+      width: 84px;
+      height: 84px;
       border-radius: 50%;
-      border: none;
       overflow: hidden;
+      background: #111827;
     }
 
     .avatar-inner img {
@@ -187,23 +206,22 @@
       display: block;
     }
 
-    /* ---- Name & bio ---- */
     .profile-name {
-      font-size: 1.65rem;
+      font-size: clamp(1.3rem, 3.2vw, 1.75rem);
       font-weight: 700;
-      letter-spacing: -0.5px;
-      text-align: center;
-      margin-bottom: 10px;
-      height: 3.6rem;
+      letter-spacing: -0.4px;
+      margin-bottom: 8px;
+      min-height: 2.3rem;
       display: flex;
       align-items: center;
       justify-content: center;
       gap: 2px;
       white-space: nowrap;
+      max-width: 100%;
     }
 
     .profile-name .name-text {
-      background: linear-gradient(90deg, #e2e8f0, #a78bfa, #38bdf8);
+      background: linear-gradient(90deg, #f1f5f9, #b7e65a, #fbbf24);
       -webkit-background-clip: text;
       -webkit-text-fill-color: transparent;
       background-clip: text;
@@ -212,8 +230,8 @@
     .profile-name .cursor {
       display: inline-block;
       width: 3px;
-      height: 1.5rem;
-      background: #a78bfa;
+      height: 1.35rem;
+      background: #76b900;
       border-radius: 2px;
       margin-left: 3px;
       vertical-align: middle;
@@ -233,23 +251,205 @@
     }
 
     .profile-bio {
-      font-size: 0.95rem;
+      font-size: 0.96rem;
       font-weight: 400;
       color: var(--text-secondary);
-      text-align: center;
-      max-width: 340px;
-      line-height: 1.6;
-      margin-bottom: 44px;
+      max-width: 480px;
+      line-height: 1.55;
+      margin-bottom: 18px;
     }
 
-    /* ---- Divider ---- */
     .divider {
-      width: 60px;
+      width: 72px;
       height: 2px;
-      background: linear-gradient(90deg, #7c3aed, #06b6d4);
+      background: linear-gradient(90deg, var(--tech), var(--fit), var(--achados));
       border-radius: 99px;
-      margin-bottom: 36px;
-      opacity: 0.7;
+      opacity: 0.85;
+    }
+
+    /* ---- Quick nav (mobile only) ---- */
+    .quick-nav {
+      display: none;
+      width: 100%;
+      max-width: 480px;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+      margin-bottom: 20px;
+    }
+
+    .quick-pill {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      padding: 10px 8px;
+      border-radius: 999px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      text-decoration: none;
+      color: var(--text-primary);
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid var(--border);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      transition: background 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
+    }
+
+    .quick-pill:hover {
+      background: rgba(255, 255, 255, 0.09);
+      transform: translateY(-2px);
+    }
+
+    .quick-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      flex-shrink: 0;
+    }
+
+    .quick-pill.pill-tech .quick-dot {
+      background: var(--tech);
+    }
+
+    .quick-pill.pill-fit .quick-dot {
+      background: var(--fit);
+    }
+
+    .quick-pill.pill-achados .quick-dot {
+      background: var(--achados);
+    }
+
+    /* ---- 3-column grid ---- */
+    .channels-grid {
+      width: 100%;
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 20px;
+      align-items: stretch;
+    }
+
+    .channel-col {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      padding: 24px 20px 22px;
+      border-radius: 24px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      overflow: hidden;
+      scroll-margin-top: 20px;
+      transition: border-color 0.25s ease, box-shadow 0.25s ease, transform 0.25s ease;
+    }
+
+    .channel-col::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 3px;
+      background: var(--col-accent);
+      opacity: 0.9;
+    }
+
+    .channel-col::after {
+      content: '';
+      position: absolute;
+      top: -80px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 260px;
+      height: 180px;
+      background: radial-gradient(ellipse at center, var(--col-glow), transparent 72%);
+      pointer-events: none;
+      opacity: 0.55;
+      z-index: 0;
+    }
+
+    .channel-col > * {
+      position: relative;
+      z-index: 1;
+    }
+
+    .channel-col:hover {
+      border-color: var(--col-border-hover);
+      box-shadow: 0 18px 46px rgba(0, 0, 0, 0.35), 0 0 0 1px var(--col-soft);
+    }
+
+    .col-tech {
+      --col-accent: var(--tech);
+      --col-soft: var(--tech-soft);
+      --col-glow: var(--tech-glow);
+      --col-border-hover: rgba(118, 185, 0, 0.35);
+      --col-badge-text: #a3e635;
+      --col-btn-grad: linear-gradient(135deg, #3f6212, #76b900);
+    }
+
+    .col-fit {
+      --col-accent: var(--fit);
+      --col-soft: var(--fit-soft);
+      --col-glow: var(--fit-glow);
+      --col-border-hover: rgba(252, 76, 1, 0.35);
+      --col-badge-text: #fb923c;
+      --col-btn-grad: linear-gradient(135deg, #c2410c, #fc4c01);
+    }
+
+    .col-achados {
+      --col-accent: var(--achados);
+      --col-soft: var(--achados-soft);
+      --col-glow: var(--achados-glow);
+      --col-border-hover: rgba(245, 158, 11, 0.35);
+      --col-badge-text: #fcd34d;
+      --col-btn-grad: linear-gradient(135deg, #b45309, #f59e0b);
+    }
+
+    /* ---- Card header ---- */
+    .channel-header {
+      margin-bottom: 20px;
+      text-align: center;
+    }
+
+    .channel-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 4px 11px;
+      border-radius: 999px;
+      font-size: 0.68rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--col-badge-text);
+      background: var(--col-soft);
+      border: 1px solid rgba(255, 255, 255, 0.06);
+      margin-bottom: 12px;
+    }
+
+    .channel-tag-dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--col-accent);
+    }
+
+    .channel-title {
+      font-size: 1.32rem;
+      font-weight: 700;
+      letter-spacing: -0.3px;
+      color: var(--text-primary);
+      margin-bottom: 6px;
+    }
+
+    .channel-desc {
+      font-size: 0.86rem;
+      line-height: 1.45;
+      color: var(--text-muted);
+      min-height: 2.8em;
+      display: flex;
+      align-items: center;
+      justify-content: center;
     }
 
     /* ---- Link buttons ---- */
@@ -257,262 +457,271 @@
       width: 100%;
       display: flex;
       flex-direction: column;
-      gap: 16px;
+      gap: 12px;
     }
 
     .link-btn {
       position: relative;
       display: flex;
       align-items: center;
-      gap: 16px;
+      gap: 13px;
       width: 100%;
-      padding: 18px 24px;
-      border-radius: 18px;
+      padding: 14px 15px;
+      border-radius: 16px;
       text-decoration: none;
       font-family: 'Outfit', sans-serif;
-      font-size: 1rem;
-      font-weight: 600;
       color: var(--text-primary);
-      background: var(--surface);
+      background: var(--surface-btn);
       border: 1px solid var(--border);
-      backdrop-filter: blur(12px);
-      -webkit-backdrop-filter: blur(12px);
-      transition: transform 0.22s cubic-bezier(.34, 1.56, .64, 1),
-        background 0.22s ease,
-        border-color 0.22s ease,
-        box-shadow 0.22s ease;
-      cursor: pointer;
-      overflow: hidden;
-    }
-
-    .link-btn::before {
-      content: '';
-      position: absolute;
-      inset: 0;
-      border-radius: inherit;
-      opacity: 0;
-      transition: opacity 0.3s ease;
+      transition: transform 0.2s cubic-bezier(.34, 1.56, .64, 1),
+        background 0.2s ease,
+        border-color 0.2s ease,
+        box-shadow 0.2s ease;
     }
 
     .link-btn:hover {
-      transform: translateY(-4px) scale(1.015);
+      transform: translateY(-3px);
       background: var(--surface-hover);
-      border-color: var(--border-hover);
+      border-color: var(--btn-border, var(--border-hover));
+      box-shadow: 0 10px 28px var(--btn-glow, rgba(0, 0, 0, 0.3));
     }
 
-    /* Telegram button */
+    .link-btn:focus-visible,
+    .social-btn:focus-visible,
+    .quick-pill:focus-visible {
+      outline: 2px solid var(--col-accent, #76b900);
+      outline-offset: 2px;
+    }
+
+    .btn-site {
+      --btn-glow: var(--col-glow);
+      --btn-border: var(--col-border-hover);
+    }
+
+    .btn-site .icon-wrap {
+      background: var(--col-btn-grad);
+    }
+
     .btn-telegram {
-      --btn-glow: rgba(6, 182, 212, 0.4);
-    }
-
-    .btn-telegram:hover {
-      box-shadow: 0 8px 40px var(--btn-glow), 0 0 0 1px rgba(6, 182, 212, 0.3);
+      --btn-glow: rgba(6, 182, 212, 0.28);
+      --btn-border: rgba(6, 182, 212, 0.35);
     }
 
     .btn-telegram .icon-wrap {
       background: linear-gradient(135deg, #0088cc, #06b6d4);
     }
 
-    /* Hostinger button */
-    .btn-hostinger {
-      --btn-glow: rgba(124, 58, 237, 0.4);
-    }
-
-    .btn-hostinger:hover {
-      box-shadow: 0 8px 40px var(--btn-glow), 0 0 0 1px rgba(124, 58, 237, 0.3);
-    }
-
-    .btn-hostinger .icon-wrap {
-      background: linear-gradient(135deg, #7c3aed, #a855f7);
-    }
-
-    /* Bot de Alertas button */
-    .btn-bot {
-      --btn-glow: rgba(245, 158, 11, 0.4);
-    }
-
-    .btn-bot:hover {
-      box-shadow: 0 8px 40px var(--btn-glow), 0 0 0 1px rgba(245, 158, 11, 0.3);
-    }
-
-    .btn-bot .icon-wrap {
-      background: linear-gradient(135deg, #7c3aed, #f59e0b);
-    }
-
-    /* Site button */
-    .btn-site {
-      --btn-glow: rgba(16, 185, 129, 0.4);
-    }
-
-    .btn-site:hover {
-      box-shadow: 0 8px 40px var(--btn-glow), 0 0 0 1px rgba(16, 185, 129, 0.3);
-    }
-
-    .btn-site .icon-wrap {
-      background: linear-gradient(135deg, #059669, #10b981);
-    }
-
-    /* System button */
-    .btn-system {
-      --btn-glow: rgba(99, 102, 241, 0.4);
-    }
-
-    .btn-system:hover {
-      box-shadow: 0 8px 40px var(--btn-glow), 0 0 0 1px rgba(99, 102, 241, 0.3);
-    }
-
-    .btn-system .icon-wrap {
-      background: linear-gradient(135deg, #4f46e5, #818cf8);
-    }
-
-    /* Automation button */
-    .btn-automation {
-      --btn-glow: rgba(249, 115, 22, 0.4);
-    }
-
-    .btn-automation:hover {
-      box-shadow: 0 8px 40px var(--btn-glow), 0 0 0 1px rgba(249, 115, 22, 0.3);
-    }
-
-    .btn-automation .icon-wrap {
-      background: linear-gradient(135deg, #ea580c, #f97316);
-    }
-
-    /* WhatsApp button */
     .btn-whatsapp {
-      --btn-glow: rgba(37, 211, 102, 0.4);
-    }
-
-    .btn-whatsapp:hover {
-      box-shadow: 0 8px 40px var(--btn-glow), 0 0 0 1px rgba(37, 211, 102, 0.3);
+      --btn-glow: rgba(37, 211, 102, 0.28);
+      --btn-border: rgba(37, 211, 102, 0.35);
     }
 
     .btn-whatsapp .icon-wrap {
       background: linear-gradient(135deg, #128c7e, #25d366);
     }
 
-    /* Facebook button */
-    .btn-facebook {
-      --btn-glow: rgba(24, 119, 242, 0.4);
-    }
-
-    .btn-facebook:hover {
-      box-shadow: 0 8px 40px var(--btn-glow), 0 0 0 1px rgba(24, 119, 242, 0.3);
-    }
-
-    .btn-facebook .icon-wrap {
-      background: linear-gradient(135deg, #1877f2, #4293ff);
-    }
-
-    /* Instagram button */
-    .btn-instagram {
-      --btn-glow: rgba(225, 48, 108, 0.4);
-    }
-
-    .btn-instagram:hover {
-      box-shadow: 0 8px 40px var(--btn-glow), 0 0 0 1px rgba(225, 48, 108, 0.3);
-    }
-
-    .btn-instagram .icon-wrap {
-      background: linear-gradient(135deg, #833ab4, #e1306c, #f77737);
-    }
-
-    /* TikTok button */
-    .btn-tiktok {
-      --btn-glow: rgba(37, 244, 238, 0.35);
-    }
-
-    .btn-tiktok:hover {
-      box-shadow: 0 8px 40px var(--btn-glow), 0 0 0 1px rgba(37, 244, 238, 0.3);
-    }
-
-    .btn-tiktok .icon-wrap {
-      background: linear-gradient(135deg, #25f4ee, #fe2c55);
-    }
-
-    /* Icon wrap */
     .icon-wrap {
-      width: 44px;
-      height: 44px;
+      width: 42px;
+      height: 42px;
       border-radius: 12px;
       display: flex;
       align-items: center;
       justify-content: center;
       flex-shrink: 0;
-      transition: transform 0.22s ease;
+      transition: transform 0.2s ease;
     }
 
     .link-btn:hover .icon-wrap {
-      transform: scale(1.1) rotate(-4deg);
+      transform: scale(1.08) rotate(-3deg);
     }
 
     .icon-wrap svg {
-      width: 22px;
-      height: 22px;
+      width: 21px;
+      height: 21px;
+      display: block;
+    }
+
+    .icon-fill {
       fill: #fff;
+      stroke: none;
+    }
+
+    .icon-stroke {
+      fill: none;
+      stroke: #fff;
+      stroke-width: 2;
+      stroke-linecap: round;
+      stroke-linejoin: round;
     }
 
     .btn-text {
       display: flex;
       flex-direction: column;
       gap: 2px;
+      min-width: 0;
     }
 
     .btn-label {
-      font-size: 1rem;
+      font-size: 0.96rem;
       font-weight: 600;
-      color: #f1f5f9;
+      color: var(--text-primary);
+      line-height: 1.2;
     }
 
     .btn-sublabel {
-      font-size: 0.78rem;
+      font-size: 0.77rem;
       font-weight: 400;
       color: var(--text-secondary);
+      line-height: 1.25;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
     }
 
     .btn-arrow {
       margin-left: auto;
-      opacity: 0.35;
-      transition: opacity 0.2s ease, transform 0.2s ease;
+      width: 17px;
+      height: 17px;
+      fill: none;
+      stroke: currentColor;
+      stroke-width: 2;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      opacity: 0.4;
       flex-shrink: 0;
+      transition: opacity 0.2s ease, transform 0.2s ease;
     }
 
     .link-btn:hover .btn-arrow {
-      opacity: 0.8;
-      transform: translateX(4px);
+      opacity: 0.9;
+      transform: translateX(3px);
     }
 
-    /* ---- Badge / tag ---- */
-    .badge {
-      position: absolute;
-      top: 10px;
-      right: 14px;
-      font-size: 0.65rem;
-      font-weight: 700;
-      text-transform: uppercase;
+    /* ---- Social strip (Tech card) ---- */
+    .social-section {
+      margin-top: 20px;
+      padding-top: 18px;
+      border-top: 1px solid rgba(255, 255, 255, 0.07);
+    }
+
+    .social-title {
+      font-size: 0.7rem;
+      font-weight: 600;
       letter-spacing: 0.08em;
-      padding: 3px 8px;
-      border-radius: 99px;
-      background: linear-gradient(90deg, #7c3aed, #06b6d4);
+      text-transform: uppercase;
+      color: var(--text-muted);
+      text-align: center;
+      margin-bottom: 10px;
+    }
+
+    .social-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 8px;
+    }
+
+    .social-btn {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      padding: 11px 6px;
+      border-radius: 14px;
+      text-decoration: none;
+      color: var(--text-secondary);
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid var(--border);
+      font-size: 0.74rem;
+      font-weight: 500;
+      transition: transform 0.2s ease, background 0.2s ease, border-color 0.2s ease, color 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .social-btn:hover {
+      transform: translateY(-2px);
       color: #fff;
-      opacity: 0;
-      transform: translateY(-4px);
-      transition: opacity 0.2s ease, transform 0.2s ease;
+      background: rgba(255, 255, 255, 0.07);
+      border-color: var(--social-border);
+      box-shadow: 0 8px 20px var(--social-glow);
     }
 
-    .link-btn:hover .badge {
-      opacity: 1;
-      transform: translateY(0);
+    .social-icon {
+      width: 28px;
+      height: 28px;
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
     }
 
-    /* ---- Pulse dot ---- */
+    .social-icon svg {
+      width: 15px;
+      height: 15px;
+      display: block;
+    }
+
+    .social-instagram {
+      --social-border: rgba(225, 48, 108, 0.4);
+      --social-glow: rgba(225, 48, 108, 0.25);
+    }
+
+    .social-instagram .social-icon {
+      background: linear-gradient(135deg, #833ab4, #e1306c, #f77737);
+    }
+
+    .social-tiktok {
+      --social-border: rgba(37, 244, 238, 0.35);
+      --social-glow: rgba(37, 244, 238, 0.2);
+    }
+
+    .social-tiktok .social-icon {
+      background: linear-gradient(135deg, #0ea5e9, #fe2c55);
+    }
+
+    .social-facebook {
+      --social-border: rgba(24, 119, 242, 0.45);
+      --social-glow: rgba(24, 119, 242, 0.25);
+    }
+
+    .social-facebook .social-icon {
+      background: linear-gradient(135deg, #1877f2, #4293ff);
+    }
+
+    /* ---- Card footer note (Fit & Achados) ---- */
+    .col-footer-note {
+      margin-top: auto;
+      padding-top: 20px;
+    }
+
+    .col-footer-inner {
+      width: 100%;
+      border-top: 1px solid rgba(255, 255, 255, 0.07);
+      padding-top: 18px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      font-size: 0.78rem;
+      color: var(--text-muted);
+      text-align: center;
+    }
+
+    .note-dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--col-accent);
+      box-shadow: 0 0 10px var(--col-accent);
+      flex-shrink: 0;
+    }
+
+    /* ---- Status & Footer ---- */
     .pulse-dot {
       width: 8px;
       height: 8px;
       border-radius: 50%;
       background: #22c55e;
       display: inline-block;
-      margin-right: 2px;
       position: relative;
     }
 
@@ -537,55 +746,58 @@
       }
     }
 
-    /* ---- Status bar ---- */
     .status-bar {
-      margin-top: 12px;
+      margin-top: 28px;
       display: flex;
       align-items: center;
-      gap: 6px;
-      font-size: 0.78rem;
+      justify-content: center;
+      gap: 8px;
+      font-size: 0.8rem;
       color: #4ade80;
       font-weight: 500;
     }
 
-    /* ---- Footer ---- */
     .footer {
-      margin-top: 52px;
+      margin-top: 12px;
       font-size: 0.75rem;
-      color: rgba(148, 163, 184, 0.45);
+      color: rgba(148, 163, 184, 0.55);
       text-align: center;
-      letter-spacing: 0.04em;
+      letter-spacing: 0.03em;
     }
 
     /* ---- Entrance animation ---- */
-    .card>* {
+    .hero,
+    .quick-nav,
+    .channel-col,
+    .status-bar,
+    .footer {
       opacity: 0;
-      transform: translateY(20px);
+      transform: translateY(18px);
       animation: fadeUp 0.55s cubic-bezier(.22, 1, .36, 1) forwards;
     }
 
-    .avatar-wrap {
+    .hero {
       animation-delay: 0.05s;
     }
 
-    .profile-name {
+    .quick-nav {
       animation-delay: 0.12s;
     }
 
-    .profile-bio {
-      animation-delay: 0.18s;
+    .col-tech {
+      animation-delay: 0.16s;
     }
 
-    .divider {
+    .col-fit {
       animation-delay: 0.24s;
     }
 
-    .links-list {
-      animation-delay: 0.30s;
+    .col-achados {
+      animation-delay: 0.32s;
     }
 
     .status-bar {
-      animation-delay: 0.36s;
+      animation-delay: 0.38s;
     }
 
     .footer {
@@ -599,14 +811,73 @@
       }
     }
 
+    @media (prefers-reduced-motion: reduce) {
+      *,
+      *::before,
+      *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+      }
+
+      .hero,
+      .quick-nav,
+      .channel-col,
+      .status-bar,
+      .footer {
+        opacity: 1;
+        transform: none;
+      }
+    }
+
     /* ---- Responsive ---- */
-    @media (max-width: 520px) {
-      .profile-name {
-        font-size: 1.35rem;
+    @media (max-width: 959px) {
+      .wrapper {
+        padding: 36px 16px 32px;
+        justify-content: flex-start;
+      }
+
+      .hero {
+        margin-bottom: 22px;
+      }
+
+      .quick-nav {
+        display: grid;
+      }
+
+      .channels-grid {
+        grid-template-columns: 1fr;
+        max-width: 480px;
+        gap: 18px;
+      }
+
+      .channel-desc {
+        min-height: 0;
+      }
+
+      .social-section {
+        margin-top: 18px;
+      }
+
+      .col-footer-note {
+        padding-top: 18px;
+      }
+    }
+
+    @media (max-width: 420px) {
+      .channel-col {
+        padding: 22px 16px 18px;
+        border-radius: 20px;
       }
 
       .link-btn {
-        padding: 16px 18px;
+        padding: 13px 13px;
+        gap: 11px;
+      }
+
+      .quick-pill {
+        font-size: 0.78rem;
+        padding: 9px 6px;
       }
     }
   </style>
@@ -624,226 +895,291 @@
 
   <!-- Main content -->
   <main class="wrapper">
-    <div class="card">
+    <div class="hub">
 
-      <!-- Avatar com foto -->
-      <div class="avatar-wrap">
-        <div class="avatar-ring" aria-hidden="true"></div>
-        <div class="avatar-inner">
-          <img src="media/andre.png" alt="Foto de André Indica" />
+      <!-- Hero -->
+      <header class="hero">
+        <div class="avatar-wrap">
+          <div class="avatar-ring" aria-hidden="true"></div>
+          <div class="avatar-inner">
+            <img src="media/andre.png" alt="Foto de André Indica" />
+          </div>
         </div>
-      </div>
 
-      <!-- Nome -->
-      <h1 class="profile-name"><span class="name-text" id="typed-name"></span><span class="cursor" id="cursor"></span>
-      </h1>
+        <h1 class="profile-name">
+          <span class="name-text" id="typed-name">André Indica</span><span class="cursor" id="cursor"
+            aria-hidden="true"></span>
+        </h1>
 
-      <!-- Bio -->
-      <p class="profile-bio">
-        Acesse minhas ofertas e canais exclusivos abaixo 👇
-      </p>
+        <p class="profile-bio">
+          Escolha seu canal de ofertas e entre nos grupos gratuitos 👇
+        </p>
 
-      <div class="divider"></div>
+        <div class="divider" aria-hidden="true"></div>
+      </header>
 
-      <!-- Botões de link -->
-      <nav class="links-list" aria-label="Links do André Indica">
-
-        <!-- Site -->
-        <a id="link-site" href="https://promos.andreindicatech.com.br" target="_blank"
-          rel="noopener noreferrer" class="link-btn btn-site"
-          aria-label="Site oficial do André Indica">
-          <div class="icon-wrap">
-            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" fill="none"
-              stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-              <circle cx="12" cy="12" r="10"></circle>
-              <line x1="2" y1="12" x2="22" y2="12"></line>
-              <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
-            </svg>
-          </div>
-          <div class="btn-text">
-            <span class="btn-label">🌐 Site Oficial</span>
-            <span class="btn-sublabel">Promoções de informática e tecnologia 💻</span>
-          </div>
-          <svg class="btn-arrow" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor"
-            stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <path d="M5 12h14M12 5l7 7-7 7" />
-          </svg>
-          <span class="badge">Site</span>
-        </a>
-
-        <!-- Telegram -->
-        <a id="link-telegram" href="https://t.me/Nitro_Tech_1" target="_blank" rel="noopener noreferrer"
-          class="link-btn btn-telegram" aria-label="Entrar no canal do Telegram">
-          <div class="icon-wrap">
-            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-              <path
-                d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm5.894 8.221-1.97 9.28c-.145.658-.537.818-1.084.508l-3-2.21-1.447 1.394c-.16.16-.295.295-.605.295l.213-3.053 5.56-5.023c.242-.213-.054-.333-.373-.12L7.26 13.47l-2.969-.924c-.645-.204-.645-.645.136-.953l11.57-4.461c.537-.194 1.006.131.897.089z" />
-            </svg>
-          </div>
-          <div class="btn-text">
-            <span class="btn-label">✈️ Telegram</span>
-            <span class="btn-sublabel">Canal oficial André Indica 🔥</span>
-          </div>
-          <svg class="btn-arrow" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor"
-            stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <path d="M5 12h14M12 5l7 7-7 7" />
-          </svg>
-          <span class="badge">Entrar</span>
-        </a>
-
-        <!-- WhatsApp -->
-        <a id="link-whatsapp" href="https://chat.whatsapp.com/Jxjt68Mfr9J4tx1vIS82DD" target="_blank"
-          rel="noopener noreferrer" class="link-btn btn-whatsapp" aria-label="Entrar no grupo do WhatsApp">
-          <div class="icon-wrap">
-            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-              <path
-                d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z" />
-            </svg>
-          </div>
-          <div class="btn-text">
-            <span class="btn-label">💬 WhatsApp</span>
-            <span class="btn-sublabel">Grupo de ofertas e novidades 💬</span>
-          </div>
-          <svg class="btn-arrow" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor"
-            stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <path d="M5 12h14M12 5l7 7-7 7" />
-          </svg>
-          <span class="badge">Entrar</span>
-        </a>
-
-        <!-- Bot de Alertas -->
-        <a id="link-bot" href="https://t.me/alertas_andre_bot" target="_blank" rel="noopener noreferrer"
-          class="link-btn btn-bot" aria-label="Acessar o Bot de Alertas no Telegram">
-          <div class="icon-wrap">
-            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-              <path
-                d="M12 2a2 2 0 0 1 2 2v1h3a3 3 0 0 1 3 3v9a3 3 0 0 1-3 3H7a3 3 0 0 1-3-3V8a3 3 0 0 1 3-3h3V4a2 2 0 0 1 2-2zm0 2v1h-2V4h2zm-5 5v9a1 1 0 0 0 1 1h10a1 1 0 0 0 1-1V8a1 1 0 0 0-1-1H7a1 1 0 0 0-1 1zm2 2h2v2H9v-2zm6 0h2v2h-2v-2zm-4 4h2v2h-2v-2z" />
-            </svg>
-          </div>
-          <div class="btn-text">
-            <span class="btn-label">🤖 Bot de Alertas</span>
-            <span class="btn-sublabel">Receba ofertas direto no seu Telegram ⚡</span>
-          </div>
-          <svg class="btn-arrow" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor"
-            stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <path d="M5 12h14M12 5l7 7-7 7" />
-          </svg>
-          <span class="badge">Usar Bot</span>
-        </a>
-
-        <!-- André Alerta -->
-        <a id="link-alerta" href="https://promos.andreindicatech.com.br/nitro-alerta/" target="_blank"
-          rel="noopener noreferrer" class="link-btn btn-telegram" aria-label="Acessar André Alerta">
-          <div class="icon-wrap">
-            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" fill="none"
-              stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"></path>
-              <path d="M13.73 21a2 2 0 0 1-3.46 0"></path>
-            </svg>
-          </div>
-          <div class="btn-text">
-            <span class="btn-label">🔔 André Alerta</span>
-            <span class="btn-sublabel">Alertas de ofertas e promoções 🔥</span>
-          </div>
-          <svg class="btn-arrow" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor"
-            stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <path d="M5 12h14M12 5l7 7-7 7" />
-          </svg>
-          <span class="badge">Abrir</span>
-        </a>
-
-        <!-- Facebook -->
-        <a id="link-facebook" href="https://www.facebook.com/profile.php?id=100069882953168" target="_blank"
-          rel="noopener noreferrer" class="link-btn btn-facebook" aria-label="Perfil no Facebook">
-          <div class="icon-wrap">
-            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-              <path
-                d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z" />
-            </svg>
-          </div>
-          <div class="btn-text">
-            <span class="btn-label">🔵 Facebook</span>
-            <span class="btn-sublabel">Página oficial do André Indica</span>
-          </div>
-          <svg class="btn-arrow" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor"
-            stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <path d="M5 12h14M12 5l7 7-7 7" />
-          </svg>
-          <span class="badge">Seguir</span>
-        </a>
-
-        <!-- Instagram -->
-        <a id="link-instagram" href="https://www.instagram.com/andreindicatech/" target="_blank"
-          rel="noopener noreferrer" class="link-btn btn-instagram" aria-label="Perfil no Instagram">
-          <div class="icon-wrap">
-            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" fill="none"
-              stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-              <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
-              <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
-              <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
-            </svg>
-          </div>
-          <div class="btn-text">
-            <span class="btn-label">📸 Instagram</span>
-            <span class="btn-sublabel">@andreindicatech</span>
-          </div>
-          <svg class="btn-arrow" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor"
-            stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <path d="M5 12h14M12 5l7 7-7 7" />
-          </svg>
-          <span class="badge">Seguir</span>
-        </a>
-
-        <!-- TikTok -->
-        <a id="link-tiktok" href="https://www.tiktok.com/@andreperes.dev" target="_blank"
-          rel="noopener noreferrer" class="link-btn btn-tiktok" aria-label="Perfil no TikTok">
-          <div class="icon-wrap">
-            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-              <path
-                d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z" />
-            </svg>
-          </div>
-          <div class="btn-text">
-            <span class="btn-label">🎵 TikTok</span>
-            <span class="btn-sublabel">@andreperes.dev</span>
-          </div>
-          <svg class="btn-arrow" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor"
-            stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <path d="M5 12h14M12 5l7 7-7 7" />
-          </svg>
-          <span class="badge">Seguir</span>
-        </a>
-
-        <!-- Hospedagem Hostinger -->
-        <a id="link-hostinger" href="https://www.hostinger.com/br?REFERRALCODE=andrecode" target="_blank"
-          rel="noopener noreferrer" class="link-btn btn-hostinger"
-          aria-label="Hospedagem de sites com Hostinger">
-          <div class="icon-wrap">
-            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" fill="none"
-              stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-              <rect x="2" y="2" width="20" height="8" rx="2" ry="2"></rect>
-              <rect x="2" y="14" width="20" height="8" rx="2" ry="2"></rect>
-              <line x1="6" y1="6" x2="6.01" y2="6"></line>
-              <line x1="6" y1="18" x2="6.01" y2="18"></line>
-            </svg>
-          </div>
-          <div class="btn-text">
-            <span class="btn-label">🚀 Hospedagem Hostinger</span>
-            <span class="btn-sublabel">Ganhe até 70% OFF + domínio grátis 🎯</span>
-          </div>
-          <svg class="btn-arrow" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor"
-            stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <path d="M5 12h14M12 5l7 7-7 7" />
-          </svg>
-          <span class="badge">Oferta</span>
-        </a>
-
+      <!-- Atalhos rápidos no mobile -->
+      <nav class="quick-nav" aria-label="Atalhos dos canais">
+        <a href="#tech" class="quick-pill pill-tech"><span class="quick-dot" aria-hidden="true"></span>Tech</a>
+        <a href="#fit" class="quick-pill pill-fit"><span class="quick-dot" aria-hidden="true"></span>Fit</a>
+        <a href="#achados" class="quick-pill pill-achados"><span class="quick-dot" aria-hidden="true"></span>Achados</a>
       </nav>
+
+      <!-- Grade de 3 colunas -->
+      <div class="channels-grid">
+
+        <!-- Coluna 1: André Indica (Tech) -->
+        <section id="tech" class="channel-col col-tech" aria-labelledby="title-tech">
+          <div class="channel-header">
+            <span class="channel-tag"><span class="channel-tag-dot" aria-hidden="true"></span>Tecnologia</span>
+            <h2 id="title-tech" class="channel-title">André Indica</h2>
+            <p class="channel-desc">Hardware, notebooks, celulares, periféricos e games.</p>
+          </div>
+
+          <nav class="links-list" aria-label="Links do André Indica Tech">
+            <a id="link-tech-site" href="https://andreindica.com.br" target="_blank" rel="noopener noreferrer"
+              class="link-btn btn-site" aria-label="Site oficial do André Indica Tech">
+              <div class="icon-wrap">
+                <svg class="icon-stroke" viewBox="0 0 24 24" aria-hidden="true">
+                  <circle cx="12" cy="12" r="10"></circle>
+                  <line x1="2" y1="12" x2="22" y2="12"></line>
+                  <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+                </svg>
+              </div>
+              <div class="btn-text">
+                <span class="btn-label">Site Oficial</span>
+                <span class="btn-sublabel">andreindica.com.br</span>
+              </div>
+              <svg class="btn-arrow" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M5 12h14M12 5l7 7-7 7" />
+              </svg>
+            </a>
+
+            <a id="link-tech-telegram" href="https://t.me/Nitro_Tech_1" target="_blank" rel="noopener noreferrer"
+              class="link-btn btn-telegram" aria-label="Canal no Telegram do André Indica Tech">
+              <div class="icon-wrap">
+                <svg class="icon-fill" viewBox="0 0 24 24" aria-hidden="true">
+                  <path
+                    d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm5.894 8.221-1.97 9.28c-.145.658-.537.818-1.084.508l-3-2.21-1.447 1.394c-.16.16-.295.295-.605.295l.213-3.053 5.56-5.023c.242-.213-.054-.333-.373-.12L7.26 13.47l-2.969-.924c-.645-.204-.645-.645.136-.953l11.57-4.461c.537-.194 1.006.131.897.089z" />
+                </svg>
+              </div>
+              <div class="btn-text">
+                <span class="btn-label">Canal no Telegram</span>
+                <span class="btn-sublabel">Ofertas tech em tempo real</span>
+              </div>
+              <svg class="btn-arrow" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M5 12h14M12 5l7 7-7 7" />
+              </svg>
+            </a>
+
+            <a id="link-tech-whatsapp" href="https://chat.whatsapp.com/Jxjt68Mfr9J4tx1vIS82DD" target="_blank"
+              rel="noopener noreferrer" class="link-btn btn-whatsapp"
+              aria-label="Grupo no WhatsApp do André Indica Tech">
+              <div class="icon-wrap">
+                <svg class="icon-fill" viewBox="0 0 24 24" aria-hidden="true">
+                  <path
+                    d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z" />
+                </svg>
+              </div>
+              <div class="btn-text">
+                <span class="btn-label">Grupo no WhatsApp</span>
+                <span class="btn-sublabel">Promoções direto no celular</span>
+              </div>
+              <svg class="btn-arrow" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M5 12h14M12 5l7 7-7 7" />
+              </svg>
+            </a>
+          </nav>
+
+          <div class="social-section">
+            <p class="social-title">Redes sociais</p>
+            <div class="social-grid">
+              <a id="link-instagram" href="https://www.instagram.com/andreindicatech/" target="_blank"
+                rel="noopener noreferrer" class="social-btn social-instagram" aria-label="Instagram do André Indica">
+                <span class="social-icon">
+                  <svg class="icon-stroke" viewBox="0 0 24 24" aria-hidden="true">
+                    <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                    <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                    <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                  </svg>
+                </span>
+                <span>Instagram</span>
+              </a>
+
+              <a id="link-tiktok" href="https://www.tiktok.com/@andreperes.dev" target="_blank"
+                rel="noopener noreferrer" class="social-btn social-tiktok" aria-label="TikTok do André Indica">
+                <span class="social-icon">
+                  <svg class="icon-fill" viewBox="0 0 24 24" aria-hidden="true">
+                    <path
+                      d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z" />
+                  </svg>
+                </span>
+                <span>TikTok</span>
+              </a>
+
+              <a id="link-facebook" href="https://www.facebook.com/profile.php?id=100069882953168" target="_blank"
+                rel="noopener noreferrer" class="social-btn social-facebook" aria-label="Facebook do André Indica">
+                <span class="social-icon">
+                  <svg class="icon-fill" viewBox="0 0 24 24" aria-hidden="true">
+                    <path
+                      d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z" />
+                  </svg>
+                </span>
+                <span>Facebook</span>
+              </a>
+            </div>
+          </div>
+        </section>
+
+        <!-- Coluna 2: André Indica Fit -->
+        <section id="fit" class="channel-col col-fit" aria-labelledby="title-fit">
+          <div class="channel-header">
+            <span class="channel-tag"><span class="channel-tag-dot" aria-hidden="true"></span>Fitness &amp; Corrida</span>
+            <h2 id="title-fit" class="channel-title">André Indica Fit</h2>
+            <p class="channel-desc">Suplementos, tênis de corrida, roupas e acessórios fit.</p>
+          </div>
+
+          <nav class="links-list" aria-label="Links do André Indica Fit">
+            <a id="link-fit-site" href="https://fit.andreindica.com.br" target="_blank" rel="noopener noreferrer"
+              class="link-btn btn-site" aria-label="Site oficial do André Indica Fit">
+              <div class="icon-wrap">
+                <svg class="icon-stroke" viewBox="0 0 24 24" aria-hidden="true">
+                  <circle cx="12" cy="12" r="10"></circle>
+                  <line x1="2" y1="12" x2="22" y2="12"></line>
+                  <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+                </svg>
+              </div>
+              <div class="btn-text">
+                <span class="btn-label">Site Oficial</span>
+                <span class="btn-sublabel">fit.andreindica.com.br</span>
+              </div>
+              <svg class="btn-arrow" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M5 12h14M12 5l7 7-7 7" />
+              </svg>
+            </a>
+
+            <a id="link-fit-telegram" href="https://t.me/andreindicafit" target="_blank" rel="noopener noreferrer"
+              class="link-btn btn-telegram" aria-label="Canal no Telegram do André Indica Fit">
+              <div class="icon-wrap">
+                <svg class="icon-fill" viewBox="0 0 24 24" aria-hidden="true">
+                  <path
+                    d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm5.894 8.221-1.97 9.28c-.145.658-.537.818-1.084.508l-3-2.21-1.447 1.394c-.16.16-.295.295-.605.295l.213-3.053 5.56-5.023c.242-.213-.054-.333-.373-.12L7.26 13.47l-2.969-.924c-.645-.204-.645-.645.136-.953l11.57-4.461c.537-.194 1.006.131.897.089z" />
+                </svg>
+              </div>
+              <div class="btn-text">
+                <span class="btn-label">Canal no Telegram</span>
+                <span class="btn-sublabel">Whey, creatina e corrida</span>
+              </div>
+              <svg class="btn-arrow" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M5 12h14M12 5l7 7-7 7" />
+              </svg>
+            </a>
+
+            <a id="link-fit-whatsapp" href="https://chat.whatsapp.com/CzIeGRxFxlpBeYyz7ZtwFm" target="_blank"
+              rel="noopener noreferrer" class="link-btn btn-whatsapp"
+              aria-label="Grupo no WhatsApp do André Indica Fit">
+              <div class="icon-wrap">
+                <svg class="icon-fill" viewBox="0 0 24 24" aria-hidden="true">
+                  <path
+                    d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z" />
+                </svg>
+              </div>
+              <div class="btn-text">
+                <span class="btn-label">Grupo no WhatsApp</span>
+                <span class="btn-sublabel">Ofertas fitness no seu zap</span>
+              </div>
+              <svg class="btn-arrow" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M5 12h14M12 5l7 7-7 7" />
+              </svg>
+            </a>
+          </nav>
+
+          <div class="col-footer-note">
+            <div class="col-footer-inner">
+              <span class="note-dot" aria-hidden="true"></span>
+              <span>Ofertas fitness atualizadas 24h</span>
+            </div>
+          </div>
+        </section>
+
+        <!-- Coluna 3: Achados André Indica -->
+        <section id="achados" class="channel-col col-achados" aria-labelledby="title-achados">
+          <div class="channel-header">
+            <span class="channel-tag"><span class="channel-tag-dot" aria-hidden="true"></span>Casa &amp; Dia a Dia</span>
+            <h2 id="title-achados" class="channel-title">Achados André Indica</h2>
+            <p class="channel-desc">Cozinha, eletroportáteis, beleza, moda e utilidades.</p>
+          </div>
+
+          <nav class="links-list" aria-label="Links do Achados André Indica">
+            <a id="link-achados-site" href="https://achadinhos.andreindica.com.br" target="_blank"
+              rel="noopener noreferrer" class="link-btn btn-site" aria-label="Site oficial do Achados André Indica">
+              <div class="icon-wrap">
+                <svg class="icon-stroke" viewBox="0 0 24 24" aria-hidden="true">
+                  <circle cx="12" cy="12" r="10"></circle>
+                  <line x1="2" y1="12" x2="22" y2="12"></line>
+                  <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+                </svg>
+              </div>
+              <div class="btn-text">
+                <span class="btn-label">Site Oficial</span>
+                <span class="btn-sublabel">achadinhos.andreindica.com.br</span>
+              </div>
+              <svg class="btn-arrow" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M5 12h14M12 5l7 7-7 7" />
+              </svg>
+            </a>
+
+            <a id="link-achados-telegram" href="https://t.me/nitroofertas_achadinhos" target="_blank"
+              rel="noopener noreferrer" class="link-btn btn-telegram"
+              aria-label="Canal no Telegram do Achados André Indica">
+              <div class="icon-wrap">
+                <svg class="icon-fill" viewBox="0 0 24 24" aria-hidden="true">
+                  <path
+                    d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm5.894 8.221-1.97 9.28c-.145.658-.537.818-1.084.508l-3-2.21-1.447 1.394c-.16.16-.295.295-.605.295l.213-3.053 5.56-5.023c.242-.213-.054-.333-.373-.12L7.26 13.47l-2.969-.924c-.645-.204-.645-.645.136-.953l11.57-4.461c.537-.194 1.006.131.897.089z" />
+                </svg>
+              </div>
+              <div class="btn-text">
+                <span class="btn-label">Canal no Telegram</span>
+                <span class="btn-sublabel">Achadinhos e cupons todo dia</span>
+              </div>
+              <svg class="btn-arrow" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M5 12h14M12 5l7 7-7 7" />
+              </svg>
+            </a>
+
+            <a id="link-achados-whatsapp" href="https://chat.whatsapp.com/JRhCbVwMrMxFjtoZLILvAG" target="_blank"
+              rel="noopener noreferrer" class="link-btn btn-whatsapp"
+              aria-label="Grupo no WhatsApp do Achados André Indica">
+              <div class="icon-wrap">
+                <svg class="icon-fill" viewBox="0 0 24 24" aria-hidden="true">
+                  <path
+                    d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z" />
+                </svg>
+              </div>
+              <div class="btn-text">
+                <span class="btn-label">Grupo no WhatsApp</span>
+                <span class="btn-sublabel">Receba os melhores achados</span>
+              </div>
+              <svg class="btn-arrow" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M5 12h14M12 5l7 7-7 7" />
+              </svg>
+            </a>
+          </nav>
+
+          <div class="col-footer-note">
+            <div class="col-footer-inner">
+              <span class="note-dot" aria-hidden="true"></span>
+              <span>Novos achadinhos todos os dias</span>
+            </div>
+          </div>
+        </section>
+
+      </div>
 
       <!-- Status online -->
       <div class="status-bar" aria-label="Status: online">
-        <span class="pulse-dot"></span>
-        Online agora
+        <span class="pulse-dot" aria-hidden="true"></span>
+        <span>Online agora</span>
       </div>
 
       <!-- Footer -->
@@ -858,18 +1194,22 @@
     (function () {
       const texts = [
         'André Indica',
-        'Promoções de informatica e tecnologia',
+        'Tech · Fitness · Achadinhos',
+        'Ofertas selecionadas todo dia',
       ];
       const el = document.getElementById('typed-name');
+      const prefersReduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-      const TYPE_SPEED = 130;
-      const DELETE_SPEED = 55;
-      const PAUSE_AFTER = 1800;
-      const PAUSE_BEFORE = 400;
+      if (!el || prefersReduced) return;
+
+      const TYPE_SPEED = 110;
+      const DELETE_SPEED = 50;
+      const PAUSE_AFTER = 1900;
+      const PAUSE_BEFORE = 380;
 
       let textIndex = 0;
-      let charIndex = 0;
-      let deleting = false;
+      let charIndex = texts[0].length;
+      let deleting = true;
 
       function tick() {
         const current = texts[textIndex];
@@ -898,7 +1238,7 @@
         }
       }
 
-      setTimeout(tick, 700);
+      setTimeout(tick, PAUSE_AFTER);
     })();
   </script>
 
